@@ -1,6 +1,11 @@
 {
   "name": "study-guide-skill",
-  "owner": { "name": "Ali-2605" },
+  "owner": {
+    "name": "Ali-2605"
+  },
+  "metadata": {
+    "description": "Interactive offline study guides and exam practice built from your course material."
+  },
   "plugins": [
     {
       "name": "study-guide",
