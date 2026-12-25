@@ -1,0 +1,11 @@
+{
+  "name": "study-guide-skill",
+  "owner": { "name": "Ali-2605" },
+  "plugins": [
+    {
+      "name": "study-guide",
+      "source": "./",
+      "description": "Turns a folder of course material into an interactive offline study guide and an exam-practice file."
+    }
+  ]
+}

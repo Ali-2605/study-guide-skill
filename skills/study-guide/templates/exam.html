@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} — Exam Practice</title>
+<script>(function(){var t;try{t=localStorage.getItem("sg:theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body data-doc="{{DOCKEY}}-exam">
+<div class="progress-track" id="progressTrack" title="Reading progress — click to jump"><div class="progress-fill"></div><span class="progress-pct"></span></div>
+<button class="nav-fab" id="navBtn" type="button" title="Show the index">☰</button>
+<div class="nav-backdrop" id="navBackdrop"></div>
+<div class="layout">
+  <nav class="sidebar" aria-label="Index">
+    <div class="side-head">
+      <div class="side-title-row"><div class="side-title">{{TITLE}}<small>Exam Practice</small></div><button class="iconbtn" id="navClose" type="button" title="Hide the index">«</button></div>
+      <button class="iconbtn wide" id="themeBtn" type="button">☾ Dark mode</button>
+      <span class="timer" id="timerOut"></span>
+    </div>
+    <input class="nav-search" id="navSearch" type="search" placeholder="Search questions…">
+    <div id="navTree"></div>
+  </nav>
+  <main class="content">
+    <div class="hero">
+      <h1>{{TITLE}} — Exam Practice</h1>
+      <p>{{SUBTITLE}}</p>
+      <div id="examDash" class="dash"></div>
+      <div class="quiz-foot" style="background:none;border:0;padding:6px 0">
+        <label class="hint">Timer (min) <input id="timerMin" type="number" value="{{EXAM_MINUTES}}" min="5" style="width:64px"></label>
+        <button class="btn secondary" id="timerBtn" type="button">Start timer</button>
+        <label class="hint">Mock size <input id="mockN" type="number" value="{{MOCK_N}}" min="5" style="width:64px"></label>
+        <button class="btn" id="mockBtn" type="button">Random mock exam</button>
+        <button class="btn secondary" id="resetAll" type="button">Reset all scores</button>
+      </div>
+      <div class="legend">
+        <span><span class="ext">uses knowledge outside the material</span></span>
+        {{ORIGIN_LEGEND}}
+      </div>
+    </div>
+    <div id="mockHost"></div>
+{{CONTENT}}
+  </main>
+</div>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

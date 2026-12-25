@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} — Study Guide</title>
+<script>(function(){var t;try{t=localStorage.getItem("sg:theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body data-doc="{{DOCKEY}}-guide">
+<div class="progress-track" id="progressTrack" title="Reading progress — click to jump"><div class="progress-fill"></div><span class="progress-pct"></span></div>
+<button class="nav-fab" id="navBtn" type="button" title="Show the index">☰</button>
+<div class="nav-backdrop" id="navBackdrop"></div>
+<div class="layout">
+  <nav class="sidebar" aria-label="Index">
+    <div class="side-head">
+      <div class="side-title-row"><div class="side-title">{{TITLE}}<small>Study Guide</small></div><button class="iconbtn" id="navClose" type="button" title="Hide the index">«</button></div>
+      <button class="iconbtn wide" id="themeBtn" type="button">☾ Dark mode</button>
+      <span class="progress-pill" id="progressPill"></span>
+      <div class="study-time" id="studyTime" hidden></div>
+    </div>
+    <input class="nav-search" id="navSearch" type="search" placeholder="Search topics…">
+    <div id="navTree"></div>
+  </nav>
+  <main class="content">
+    <div class="hero">
+      <h1>{{TITLE}}</h1>
+      <p>{{SUBTITLE}}</p>
+      <div class="legend">
+        <span><mark>key point</mark></span>
+        <span><span class="term">term</span></span>
+        <span><span class="ext">explanation from outside the material</span></span>
+        <span><i class="sw" style="--c:var(--def)"></i>definition</span><span><i class="sw" style="--c:var(--exam)"></i>exam tip</span><span><i class="sw" style="--c:var(--warn)"></i>common mistake</span><span><i class="sw" style="--c:var(--ex)"></i>worked example</span><span><i class="sw" style="--c:var(--mnem)"></i>memory aid</span><span><i class="sw" style="--c:var(--conf)"></i>material conflict</span>
+      </div>
+    </div>
+{{CONTENT}}
+  </main>
+</div>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "study-guide",
+  "version": "1.0.0",
+  "description": "Turns a folder of course material (slides, PDFs, book questions) into an interactive offline study guide and an exam-practice file.",
+  "author": { "name": "Ali-2605" },
+  "repository": "https://github.com/Ali-2605/study-guide-skill",
+  "license": "MIT",
+  "keywords": ["study", "education", "exam", "quiz", "skill"]
+}
